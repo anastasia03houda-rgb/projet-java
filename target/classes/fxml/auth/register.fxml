@@ -1,0 +1,228 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.shape.SVGPath?>
+
+<HBox xmlns:fx="http://javafx.com/fxml/1"
+      fx:id="root"
+      fx:controller="ma.emsi.internova.controller.RegisterController"
+      stylesheets="@../../css/register.css">
+
+    <!-- PARTIE GAUCHE : PHOTOGRAPHIE -->
+
+    <VBox fx:id="photo"
+          styleClass="photo"
+          minWidth="0"
+          style="-fx-padding: 0;">
+
+        <VBox styleClass="shade"
+              VBox.vgrow="ALWAYS"
+              spacing="12">
+
+            <!-- Logo Internova -->
+
+            <VBox alignment="CENTER"
+                  maxWidth="-Infinity"
+                  spacing="2">
+
+                <SVGPath styleClass="arch"
+                         content="M0 40 V26
+                         Q0 17 10 12
+                         Q19 8 23 2
+                         Q27 8 36 12
+                         Q46 17 46 26
+                         V40
+                         M5 40 V26
+                         Q5 20 13 16
+                         Q20 12 23 9
+                         Q26 12 33 16
+                         Q41 20 41 26
+                         V40"/>
+
+                <Label text="Internova"
+                       styleClass="brand"/>
+
+            </VBox>
+
+            <Region VBox.vgrow="ALWAYS"/>
+
+            <Region styleClass="gold-line"/>
+
+            <Label text="02   /   INSCRIPTION"/>
+
+            <Label fx:id="headline"
+                   styleClass="headline"
+                   wrapText="true"/>
+
+        </VBox>
+
+    </VBox>
+
+    <!-- PARTIE DROITE : FORMULAIRE -->
+
+    <ScrollPane HBox.hgrow="ALWAYS"
+                fitToWidth="true"
+                fitToHeight="true"
+                hbarPolicy="NEVER"
+                minWidth="0"
+                prefWidth="500">
+
+        <StackPane minHeight="-Infinity">
+
+            <!-- Décoration géométrique -->
+
+            <SVGPath styleClass="tile"
+                     mouseTransparent="true"
+                     StackPane.alignment="TOP_RIGHT"
+                     content="
+                     M0 0 L40 40 80 0 120 40 160 0
+                     M40 40 L80 80 120 40 160 80
+                     M80 80 L120 120 160 80
+                     M120 120 L160 160
+                     M20 0 L160 140
+                     M60 0 L160 100
+                     M100 0 L160 60
+                     M40 20 L60 0
+                     M80 60 L140 0
+                     M120 100 L160 60"/>
+
+            <VBox alignment="CENTER"
+                  styleClass="panel"
+                  style="-fx-background-color: transparent;">
+
+                <VBox maxWidth="450"
+                      spacing="10"
+                      fx:id="form">
+
+                    <!-- Retour -->
+
+                    <Hyperlink text="←  Retour à la connexion"
+                               onAction="#back"/>
+
+                    <Label text="Créer un compte"
+                           styleClass="title"/>
+
+                    <!-- Choix du rôle -->
+
+                    <HBox spacing="8">
+
+                        <Button fx:id="student"
+                                text="Étudiant"
+                                onAction="#studentMode"
+                                HBox.hgrow="ALWAYS"
+                                prefWidth="150"
+                                maxWidth="Infinity"/>
+
+                        <Button fx:id="company"
+                                text="Entreprise"
+                                onAction="#companyMode"
+                                HBox.hgrow="ALWAYS"
+                                prefWidth="150"
+                                maxWidth="Infinity"/>
+
+                    </HBox>
+
+                    <!-- FORMULAIRE ÉTUDIANT -->
+
+                    <VBox fx:id="stud"
+                          spacing="10">
+
+                        <HBox spacing="10">
+
+                            <TextField fx:id="nom"
+                                       promptText="Nom"
+                                       HBox.hgrow="ALWAYS"/>
+
+                            <TextField fx:id="prenom"
+                                       promptText="Prénom"
+                                       HBox.hgrow="ALWAYS"/>
+
+                        </HBox>
+
+                        <TextField fx:id="ecole"
+                                   promptText="École ou université"/>
+
+                        <TextField fx:id="filiere"
+                                   promptText="Filière"/>
+
+                    </VBox>
+
+                    <!-- FORMULAIRE ENTREPRISE -->
+
+                    <VBox fx:id="ent"
+                          spacing="10">
+
+                        <TextField fx:id="raison"
+                                   promptText="Raison sociale"/>
+
+                        <TextField fx:id="secteur"
+                                   promptText="Secteur d’activité"/>
+
+                        <TextField fx:id="ville"
+                                   promptText="Ville"/>
+
+                    </VBox>
+
+                    <Separator/>
+
+                    <!-- Adresse e-mail -->
+
+                    <TextField fx:id="email"
+                               promptText="Adresse e-mail"/>
+
+                    <!-- Mot de passe -->
+
+                    <Label text="Mot de passe · 15 à 128 caractères"/>
+
+                    <StackPane>
+
+                        <PasswordField fx:id="pwd"
+                                       promptText="Mot de passe"/>
+
+                        <TextField fx:id="plain"
+                                   promptText="Mot de passe"/>
+
+                    </StackPane>
+
+                    <!-- Confirmation du mot de passe -->
+
+                    <StackPane>
+
+                        <PasswordField fx:id="confirm"
+                                       promptText="Confirmer le mot de passe"/>
+
+                        <TextField fx:id="repeat"
+                                   promptText="Confirmer le mot de passe"/>
+
+                    </StackPane>
+
+                    <!-- Affichage des mots de passe -->
+
+                    <CheckBox fx:id="show"
+                              text="Afficher les mots de passe"/>
+
+                    <!-- Messages de validation -->
+
+                    <Label fx:id="error"
+                           wrapText="true"
+                           styleClass="error"/>
+
+                    <!-- Création du compte -->
+
+                    <Button fx:id="save"
+                            text="Créer mon compte"
+                            defaultButton="true"
+                            onAction="#create"
+                            maxWidth="Infinity"
+                            styleClass="primary"/>
+
+                </VBox>
+
+            </VBox>
+
+        </StackPane>
+
+    </ScrollPane>
+
+</HBox>

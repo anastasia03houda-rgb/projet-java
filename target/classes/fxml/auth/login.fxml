@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.Group?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.image.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.shape.SVGPath?>
+<HBox xmlns:fx="http://javafx.com/fxml/1" fx:controller="ma.emsi.internova.controller.LoginController" fx:id="root" styleClass="connexionA" stylesheets="@../../connexion/connexion.css">
+ <VBox fx:id="photo" alignment="CENTER" minWidth="0" styleClass="campus">
+  <ImageView fx:id="campus" preserveRatio="true" smooth="true" accessibleText="Internova — Le point de rencontre entre talents et opportunités.">
+   <image><Image url="@../../connexion/campus.png"/></image>
+  </ImageView>
+ </VBox>
+ <Region fx:id="gold" styleClass="gold" minWidth="2" prefWidth="2" maxWidth="2"/>
+ <StackPane minWidth="0" HBox.hgrow="ALWAYS">
+  <ScrollPane fx:id="scroll" fitToWidth="true" fitToHeight="true" hbarPolicy="NEVER" focusTraversable="false" minWidth="0" minHeight="0">
+   <StackPane minWidth="0">
+  <ImageView fx:id="upper" StackPane.alignment="TOP_RIGHT" preserveRatio="true"><image><Image url="@../../connexion/haut.png"/></image></ImageView>
+  <ImageView fx:id="lower" StackPane.alignment="BOTTOM_RIGHT" preserveRatio="true"><image><Image url="@../../connexion/bas.png"/></image></ImageView>
+    <Group>
+     <VBox fx:id="form" alignment="TOP_CENTER" minWidth="526" prefWidth="526" maxWidth="526">
+      <Region fx:id="topGap" prefHeight="155"/>
+      <ImageView translateX="-8"><image><Image url="@../../connexion/filets.png"/></image></ImageView>
+      <Region prefHeight="25"/>
+      <HBox alignment="CENTER" prefHeight="68" spacing="11" translateX="-3" translateY="3">
+       <Label text="Bienvenue sur" styleClass="welcome" minWidth="-Infinity"/>
+       <Label text="Internova" styleClass="brand" minWidth="-Infinity"/>
+      </HBox>
+      <Label text="Connectez-vous à votre espace personnel." prefHeight="38" styleClass="intro"/>
+      <Region prefHeight="22"/>
+      <Label text="Adresse e-mail" maxWidth="522" prefHeight="35" alignment="CENTER_LEFT"/>
+      <HBox fx:id="mailBox" styleClass="entry" alignment="CENTER_LEFT" maxWidth="522" prefHeight="55">
+       <StackPane minWidth="64"><SVGPath content="M0 0 H24 V18 H0 Z M1 1 L12 10 L23 1"/></StackPane>
+       <TextField fx:id="email" promptText="prenom@exemple.ma" accessibleText="Adresse e-mail" HBox.hgrow="ALWAYS" onAction="#next"/>
+      </HBox>
+      <Region prefHeight="14"/>
+      <Label text="Mot de passe" maxWidth="522" prefHeight="36" alignment="CENTER_LEFT"/>
+      <HBox fx:id="passBox" styleClass="entry" alignment="CENTER_LEFT" maxWidth="522" prefHeight="55">
+       <StackPane minWidth="64"><SVGPath content="M0 9 H19 V23 H0 Z M5 9 V5 A4.5 4.5 0 0 1 14 5 V9 M9.5 14 V19 M8.5 15 H10.5"/></StackPane>
+       <StackPane HBox.hgrow="ALWAYS">
+        <PasswordField fx:id="secret" promptText="Votre mot de passe" accessibleText="Mot de passe" onAction="#login"/>
+        <TextField fx:id="clear" promptText="Votre mot de passe" accessibleText="Mot de passe visible" managed="false" visible="false" onAction="#login"/>
+       </StackPane>
+       <Button fx:id="eye" accessibleText="Afficher le mot de passe" onAction="#toggle">
+        <graphic><SVGPath fx:id="icon" content="M0 10 Q12 -7 24 10 Q12 27 0 10 Z M9 10 A3 3 0 1 0 15 10 A3 3 0 1 0 9 10"/></graphic>
+       </Button>
+      </HBox>
+      <HBox alignment="CENTER_LEFT" prefHeight="64" maxWidth="522">
+       <CheckBox fx:id="remember" text="Se souvenir de moi"/>
+       <Region HBox.hgrow="ALWAYS"/>
+       <Hyperlink text="Mot de passe oublié ?" onAction="#forgot"/>
+      </HBox>
+      <Region prefHeight="11"/>
+      <Button fx:id="submit" text="Se connecter" maxWidth="Infinity" prefHeight="58" contentDisplay="RIGHT" graphicTextGap="19" styleClass="connect" onAction="#login">
+       <graphic><StackPane><SVGPath fx:id="arrow" content="M0 7 H23 M16 0 L23 7 L16 14"/><ProgressIndicator fx:id="spinner" visible="false" managed="false" maxWidth="20" maxHeight="20"/></StackPane></graphic>
+      </Button>
+      <Region prefHeight="17"/>
+      <Button text="Créer un compte" prefHeight="54" maxWidth="Infinity" styleClass="signup" onAction="#register"/>
+      <HBox alignment="CENTER" prefHeight="85" spacing="22">
+       <Hyperlink text="Confidentialité" onAction="#privacy"/><Label text="·"/>
+       <Hyperlink text="Conditions" onAction="#terms"/><Label text="·"/>
+       <Hyperlink text="Aide" onAction="#help"/>
+      </HBox>
+      <StackPane fx:id="feedback" prefHeight="96"><Label fx:id="message" wrapText="true" visible="false" managed="false" maxWidth="520" styleClass="notice"/></StackPane>
+      <Label text="© 2026 Internova" prefHeight="46" translateX="-15" styleClass="copyright"/>
+      <Region prefHeight="36"/>
+     </VBox>
+    </Group>
+   </StackPane>
+  </ScrollPane>
+ </StackPane>
+</HBox>

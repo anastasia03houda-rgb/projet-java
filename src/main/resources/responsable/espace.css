@@ -1,0 +1,11 @@
+.resp,.resp .viewport,.resp .scroll-pane,.resp .paper{-fx-background-color:#fcf7f0;-fx-font-family:"Liberation Serif";-fx-font-size:16px}
+.resp .button.rail{-fx-background-color:transparent;-fx-font-size:19px;-fx-text-fill:#fff4dd;-fx-padding:6 12;-fx-alignment:center-left;-fx-graphic-text-gap:14;-fx-background-radius:0}
+.resp .button.rail:hover,.resp .button.rail:focused,.resp .button.rail.current{-fx-background-color:#603b21;-fx-border-color:#dda341;-fx-border-width:0 0 0 4}
+.resp .sheet{-fx-background-color:#fffbf6;-fx-border-color:#d8bfa0;-fx-border-radius:11;-fx-background-radius:11;-fx-padding:16}
+.resp .button{-fx-cursor:hand}
+
+.resp .check-box .box {-fx-background-color:#fffaf3;-fx-border-color:#cdab84;-fx-border-radius:5;-fx-background-radius:5}
+.resp .check-box:selected .mark {-fx-background-color:#85451a}
+.resp .check-box {-fx-text-fill:#552d19}
+.resp .menu-button {-fx-mark-color:#724221}
+.resp .text-field:focused {-fx-border-color:#bc8138}

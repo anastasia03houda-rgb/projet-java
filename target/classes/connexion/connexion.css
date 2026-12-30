@@ -1,0 +1,34 @@
+.connexionA { -fx-background-color:#fdf6ee; -fx-font-family:"Liberation Sans"; -fx-font-size:19px; -fx-accent:#ac6419; -fx-focus-color:#a55c10; -fx-faint-focus-color:transparent; }
+.connexionA .campus { -fx-background-color:linear-gradient(to bottom,#19150f,#342119); }
+.connexionA .gold { -fx-background-color:#f0aa32; }
+.connexionA .scroll-pane,.connexionA .viewport { -fx-padding:0; -fx-background-color:transparent; -fx-background-insets:0; }
+.connexionA .label,.connexionA .button,.connexionA .hyperlink,.connexionA .check-box { -fx-text-fill:#48210f; -fx-padding:0; }
+.connexionA .welcome,.connexionA .brand { -fx-font-family:"Liberation Serif"; -fx-font-size:53px; }
+.connexionA .brand { -fx-font-style:italic; }
+.connexionA .intro { -fx-font-size:21.5px; }
+.connexionA .entry { -fx-border-color:#d8a579; -fx-border-radius:10; -fx-background-radius:10; -fx-background-color:#fcf9f5; }
+.connexionA .entry:active { -fx-border-color:#ae641d; }
+.connexionA .entry SVGPath { -fx-stroke:#451d0e; -fx-fill:transparent; -fx-stroke-width:1.55; -fx-stroke-line-join:round; }
+.connexionA .text-field { -fx-text-fill:#351807; -fx-prompt-text-fill:#494544; -fx-padding:0; -fx-background-color:transparent; -fx-font-size:19px; -fx-pref-height:49; -fx-highlight-fill:#71401f; }
+.connexionA .button,.connexionA .hyperlink,.connexionA .check-box { -fx-cursor:hand; -fx-border-color:transparent; -fx-background-color:transparent; -fx-background-insets:0; -fx-font-size:18px; }
+.connexionA .hyperlink { -fx-underline:false; }
+.connexionA .hyperlink:hover { -fx-underline:true; }
+.connexionA .check-box { -fx-label-padding:0 0 0 13; }
+.connexionA .check-box .box { -fx-background-color:transparent; -fx-border-color:#49200f; -fx-border-width:1.5; -fx-border-radius:5; -fx-padding:3; }
+.connexionA .check-box .mark { -fx-padding:7.5; }
+.connexionA .check-box:selected .mark { -fx-background-color:#54250c; }
+.connexionA .entry .button { -fx-pref-width:59; -fx-min-width:59; -fx-pref-height:45; }
+.connexionA .entry .button:hover { -fx-background-color:#f6eadc; }
+.connexionA .connect,.connexionA .signup { -fx-font-family:"Liberation Serif"; -fx-font-size:26px; -fx-font-weight:bold; -fx-border-radius:11; -fx-background-radius:11; -fx-border-color:#4a200c; -fx-border-width:1.5; }
+.connexionA .connect { -fx-background-color:#53260d; -fx-text-fill:white; }
+.connexionA .connect SVGPath { -fx-stroke:white; -fx-stroke-width:2; -fx-fill:transparent; }
+.connexionA .connect:hover { -fx-background-color:#653519; }
+.connexionA .signup:hover { -fx-background-color:#f6e7d6; }
+.connexionA .button:focused,.connexionA .hyperlink:focused,.connexionA .check-box:focused { -fx-border-color:#c88527; -fx-border-insets:-2; }
+.connexionA .notice { -fx-text-alignment:center; -fx-text-fill:#823806; -fx-font-size:18px; }
+.connexionA .copyright { -fx-font-size:18px; }
+.connexionA #form { -fx-translate-x:1; }
+.connexionA .welcome { -fx-scale-x:.98; }
+.connexionA .entry .button:focused { -fx-border-insets:3; -fx-border-radius:5; }
+.connexionA .scroll-bar:vertical { -fx-pref-width:10; -fx-background-color:transparent; }
+.connexionA .scroll-bar:vertical .thumb { -fx-background-color:#c9a88c; }

@@ -1,0 +1,340 @@
+.root { -fx-font-family: "System"; -fx-font-size: 14px; -fx-base: #faf5eb; -fx-accent: #653c24; -fx-focus-color: #653c24; -fx-faint-focus-color: transparent; }
+.label, .check-box { -fx-text-fill: #50382d; }
+.scroll-pane, .viewport, .panel { -fx-background-color: #faf5eb; }
+.scroll-pane { -fx-padding: 0; }
+.panel { -fx-padding: 26 30; }
+.photo {
+    -fx-background-color: #50382d;
+    -fx-background-image: url("../images/riad.png");
+    -fx-background-position: center;
+    -fx-background-size: cover;
+    -fx-padding: 40;
+}
+.photo .label { -fx-text-fill: #fffcf8; -fx-effect: dropshadow(gaussian, #241509, 9, 0.4, 0, 1); }
+.brand, .wordmark, .headline, .title { -fx-font-family: Serif; -fx-font-size: 36px; -fx-font-style: italic; }
+.headline { -fx-font-size: 44px; }
+.caption { -fx-font-size: 12px; -fx-font-weight: bold; }
+.intro { -fx-font-size: 16px; -fx-max-width: 380; }
+.wordmark { -fx-text-fill: #653c24; -fx-font-size: 26px; -fx-padding: 0 0 10; }
+.title { -fx-font-style: normal; }
+.sub { -fx-padding: 0 0 9; }
+.field { -fx-background-color: #fffcf8; -fx-border-color: #c9b39e; -fx-background-radius: 8; -fx-border-radius: 8; -fx-padding: 0 9 0 14; -fx-min-height: 46; }
+.field:hover { -fx-border-color: #a66b4f; }
+.field:active { -fx-border-color: #653c24; -fx-effect: dropshadow(gaussian, rgba(53,31,16,0.17),8,0,0,2); }
+.field SVGPath { -fx-fill: transparent; -fx-stroke: #70503e; -fx-stroke-width: 1.5; -fx-stroke-line-join: round; }
+.field .text-field { -fx-background-color: transparent; -fx-padding: 9 12; -fx-text-fill: #40271e; -fx-prompt-text-fill: #806b5e; }
+.button { -fx-background-color: transparent; -fx-border-color: #653c24; -fx-border-radius: 8; -fx-background-radius: 8; -fx-text-fill: #653c24; -fx-font-weight: bold; -fx-min-height: 46; -fx-cursor: hand; }
+.button.eye { -fx-min-height: 32; -fx-padding: 5; -fx-border-color: transparent; }
+.button:hover, .button:focused { -fx-background-color: #eadbcb; }
+.button.primary { -fx-background-color: #653c24; -fx-text-fill: #fffcf8; }
+.button.primary:hover, .button.primary:focused { -fx-background-color: #492e1c; -fx-border-color: #b88d65; }
+.button:pressed { -fx-opacity: 0.78; }
+.progress-indicator { -fx-progress-color: white; }
+.hyperlink, .check-box { -fx-font-size: 13px; -fx-cursor: hand; }
+.hyperlink { -fx-text-fill: #653c24; }
+.hyperlink:focused, .hyperlink:hover { -fx-underline: true; }
+.check-box:selected .box { -fx-background-color: #653c24; }
+.check-box:selected .mark { -fx-background-color: white; }
+.notice { -fx-text-fill: #653c24; -fx-padding: 6; -fx-background-color: #efe2d4; }
+.demo { -fx-font-size: 12px; -fx-text-fill: #715d50; -fx-alignment: center; -fx-max-width: infinity; }
+
+/* Fenêtres de confirmation */
+.popup-card, .recovery, .recovery:header .header-panel {
+    -fx-background-color: #faf5eb;
+}
+.popup-card {
+    -fx-padding: 26 32 30;
+    -fx-pref-width: 432;
+    -fx-border-color: #d1baa4;
+}
+.popup-card .wordmark { -fx-padding: 0 0 2; -fx-font-size: 23px; }
+.check-badge, .info-badge {
+    -fx-min-width: 48; -fx-min-height: 48;
+    -fx-max-width: 48; -fx-max-height: 48;
+    -fx-background-radius: 24;
+    -fx-background-color: #e0eadc;
+}
+.info-badge { -fx-background-color: #edddca; }
+.popup-card SVGPath {
+    -fx-fill: transparent;
+    -fx-stroke: #505e33;
+    -fx-stroke-width: 2.8;
+    -fx-stroke-line-cap: round;
+    -fx-stroke-line-join: round;
+}
+.info-badge SVGPath { -fx-stroke: #653c24; }
+.success-heading, .info-heading {
+    -fx-font-family: Serif;
+    -fx-font-size: 23px;
+    -fx-text-fill: #505e33;
+}
+.info-heading { -fx-text-fill: #50382d; }
+.notice.success { -fx-background-color: #e0eadc; -fx-text-fill: #505e33; }
+.popup-body { -fx-text-alignment: center; -fx-line-spacing: 3; -fx-max-width: 350; }
+.backup {
+    -fx-min-height: 46;
+    -fx-background-color: #fffcf8;
+    -fx-background-radius: 8;
+    -fx-border-color: #c9b39e;
+    -fx-border-radius: 8;
+    -fx-font-family: "Monospaced";
+    -fx-font-size: 16px;
+    -fx-alignment: center;
+    -fx-text-fill: #50382d;
+}/* =====================================
+	   INTERNOVA - DESIGN PREMIUM
+	   ===================================== */
+
+	.root {
+	    -fx-font-family: "System";
+	    -fx-font-size: 14px;
+	    -fx-base: #faf5eb;
+	    -fx-accent: #653c24;
+	    -fx-focus-color: #653c24;
+	    -fx-faint-focus-color: transparent;
+	}
+
+	/* Fond principal */
+
+	.scroll-pane,
+	.viewport,
+	.panel {
+	    -fx-background-color: #faf5eb;
+	}
+
+	.panel {
+	    -fx-padding: 0;
+	}
+
+	.inset {
+	    -fx-padding: 30 26;
+	}
+
+	/* Photographie */
+
+	.photo {
+	    -fx-background-color: #653c24;
+	    -fx-background-image: url("../images/riad.png");
+	    -fx-background-position: center;
+	    -fx-background-size: cover;
+	    -fx-padding: 0;
+	}
+
+	.shade {
+	    -fx-padding: 32 36 36;
+	    -fx-background-color: linear-gradient(
+	        to bottom,
+	        rgba(53,31,16,0.66),
+	        rgba(53,31,16,0.03) 32%,
+	        transparent 48%,
+	        rgba(53,31,16,0.79)
+	    );
+	}
+
+	/* Logo et décoration */
+
+	.arch {
+	    -fx-fill: transparent;
+	    -fx-stroke: #e7bf75;
+	    -fx-stroke-width: 1.7;
+	}
+
+	.tile {
+	    -fx-fill: transparent;
+	    -fx-stroke: #ba8332;
+	    -fx-stroke-width: 0.65;
+	    -fx-opacity: 0.14;
+	}
+
+	.gold-line {
+	    -fx-background-color: #d4af67;
+	    -fx-min-height: 2;
+	    -fx-max-height: 2;
+	    -fx-pref-width: 52;
+	    -fx-max-width: 52;
+	}
+
+	/* Typographie */
+
+	.brand {
+	    -fx-font-family: Serif;
+	    -fx-font-size: 34px;
+	    -fx-font-style: normal;
+	    -fx-text-fill: #fffcf8;
+	}
+
+	.headline {
+	    -fx-font-family: Serif;
+	    -fx-font-size: 39px;
+	    -fx-font-style: italic;
+	    -fx-text-fill: white;
+	}
+
+	.intro {
+	    -fx-font-size: 16px;
+	    -fx-text-fill: #fffcf8;
+	    -fx-max-width: 380;
+	}
+
+	.eyebrow {
+	    -fx-text-fill: #653c24;
+	    -fx-font-weight: bold;
+	    -fx-font-size: 11px;
+	}
+
+	.title {
+	    -fx-font-family: Serif;
+	    -fx-font-size: 47px;
+	    -fx-font-weight: bold;
+	    -fx-font-style: normal;
+	    -fx-text-fill: #653c24;
+	}
+
+	.sub {
+	    -fx-font-size: 16px;
+	    -fx-text-fill: #50382d;
+	    -fx-padding: 0 0 12;
+	}
+
+	/* Champs de saisie */
+
+	.field {
+	    -fx-background-color: #fffcf8;
+	    -fx-border-color: #c7a481;
+	    -fx-border-radius: 9;
+	    -fx-background-radius: 9;
+	    -fx-min-height: 46;
+	    -fx-padding: 0 9 0 14;
+	}
+
+	.field:hover {
+	    -fx-border-color: #a66b4f;
+	}
+
+	.field:active {
+	    -fx-border-color: #653c24;
+	    -fx-effect: dropshadow(
+	        gaussian,
+	        rgba(53,31,16,0.17),
+	        8, 0, 0, 2
+	    );
+	}
+
+	.field SVGPath {
+	    -fx-fill: transparent;
+	    -fx-stroke: #653c24;
+	    -fx-stroke-width: 1.5;
+	}
+
+	.field .text-field {
+	    -fx-background-color: transparent;
+	    -fx-text-fill: #38241e;
+	    -fx-prompt-text-fill: #806b5e;
+	    -fx-padding: 9 12;
+	}
+
+	/* Case à cocher */
+
+	.check-box .box {
+	    -fx-border-color: #976a48;
+	    -fx-background-color: #fffcf8;
+	    -fx-border-radius: 4;
+	    -fx-background-radius: 4;
+	}
+
+	.check-box:selected .box {
+	    -fx-background-color: #653c24;
+	}
+
+	.check-box:selected .mark {
+	    -fx-background-color: white;
+	}
+
+	.check-box:focused .box {
+	    -fx-border-color: #653c24;
+	    -fx-effect: dropshadow(
+	        gaussian, #d4af67, 5, 0.2, 0, 0
+	    );
+	}
+
+	/* Boutons */
+
+	#form .primary,
+	#form .secondary {
+	    -fx-font-family: Serif;
+	    -fx-font-size: 18px;
+	    -fx-font-weight: bold;
+	    -fx-min-height: 48;
+	    -fx-background-radius: 9;
+	    -fx-border-radius: 9;
+	    -fx-cursor: hand;
+	}
+
+	#form .primary {
+	    -fx-background-color: linear-gradient(
+	        to right,
+	        #653c24,
+	        #653c24
+	    );
+	    -fx-border-color: #653c24;
+	    -fx-text-fill: white;
+	}
+
+	#form .primary:hover,
+	#form .primary:focused {
+	    -fx-background-color: #492e1c;
+	    -fx-border-color: #d4af67;
+	}
+
+	#form .secondary {
+	    -fx-background-color: transparent;
+	    -fx-border-color: #653c24;
+	    -fx-text-fill: #653c24;
+	    -fx-border-width: 1.4;
+	}
+
+	#form .secondary:hover,
+	#form .secondary:focused {
+	    -fx-background-color: #f1e3d6;
+	}
+
+	.button:pressed {
+	    -fx-opacity: 0.80;
+	}
+
+	/* Liens */
+
+	.hyperlink {
+	    -fx-text-fill: #653c24;
+	    -fx-font-size: 13px;
+	    -fx-cursor: hand;
+	}
+
+	.hyperlink:hover {
+	    -fx-underline: true;
+	    -fx-text-fill: #8c4928;
+	}
+
+	.links {
+	    -fx-padding: 9 0 0;
+	}
+
+	.links .hyperlink {
+	    -fx-text-fill: #513327;
+	}
+
+	/* Messages */
+
+	.notice {
+	    -fx-background-color: #f5e3e3;
+	    -fx-text-fill: #653c24;
+	    -fx-background-radius: 8;
+	    -fx-padding: 10 14;
+	}
+
+	.notice.success {
+	    -fx-background-color: #e0eadc;
+	    -fx-text-fill: #505e33;
+	}
+
+.photo {-fx-background-position:74% 50%;-fx-background-size:auto 100%;-fx-background-repeat:no-repeat;} .title,.brand {-fx-font-style:italic;-fx-font-weight:normal;}

@@ -1,0 +1,29 @@
+.dashboard,.dashboard-scroll,.dashboard-scroll > .viewport { -fx-background-color:#fcf6ee; }
+.student-nav { -fx-padding:9 22;-fx-background-color:#fff9f2;-fx-border-color:#ebd8c6;-fx-border-radius:0 0 15 15;-fx-background-radius:0 0 15 15; }
+.section-link { -fx-background-color:transparent;-fx-font-size:15;-fx-padding:9 10;-fx-text-fill:#492c20;-fx-border-width:0 0 2 0;-fx-border-color:transparent;}
+.section-link:hover,.section-link.active { -fx-border-color:#d5951b;-fx-text-fill:#7b3c12; }
+.cocoa { -fx-background-color:linear-gradient(to bottom right,#6c3d25,#412111);-fx-background-radius:14; }
+.shortcut,.panel-card,.interview-card { -fx-padding:12;-fx-background-color:#fffbf6;-fx-border-color:#ecd8c6;-fx-border-radius:14;-fx-background-radius:14;-fx-effect:null; }
+.shortcut,.interview-card { -fx-cursor:hand; }
+.shortcut:hover { -fx-border-color:#cc8f16; }
+.search-box { -fx-padding:2 15;-fx-background-color:#fffbf6;-fx-border-color:#ebd6c3; }
+.search-field { -fx-font-size:14;-fx-padding:7; }
+.notification-dot { -fx-fill:#ce870b; }
+.avatar { -fx-border-color:#d5951b;-fx-border-radius:24; }
+.calendar-day.today { -fx-background-color:#ce8e15;-fx-text-fill:white; }
+.calendar-day { -fx-min-height:24;-fx-min-width:24; }
+.dashboard-scroll:disabled { -fx-opacity:1; }
+.progress-bar > .bar { -fx-background-insets:0;-fx-padding:4;-fx-background-color:-fx-accent;-fx-background-radius:8; }
+.progress-bar > .track { -fx-background-color:#f1dfc7;-fx-background-radius:8; }
+.student-nav .section-link { -fx-font-size:18;-fx-font-weight:normal;-fx-padding:8 12; }
+.student-nav .signature { -fx-font-size:34;-fx-font-weight:normal; }
+.student-nav { -fx-padding:5 28; }
+.dashboard-scroll .calendar-day { -fx-font-size:16;-fx-min-height:28;-fx-font-weight:normal; }
+.dashboard-scroll .calendar-weekday { -fx-font-size:14; }
+.dashboard-scroll .search-field { -fx-font-size:16; }
+
+.student-nav, .dashboard-scroll, .button, .label, .check-box, .text-field, .combo-box { -fx-font-family:"Liberation Sans";-fx-font-weight:normal; }
+.student-nav .section-link { -fx-font-family:"Liberation Sans"; -fx-font-size:20;-fx-font-weight:normal; }
+.student-nav .signature { -fx-font-family:"Liberation Serif";-fx-font-style:italic;-fx-font-size:38; }
+.student-nav { -fx-padding:3 25; }
+.dashboard-scroll .check-box:selected .box {-fx-background-color:#928b3f;}

@@ -1,0 +1,685 @@
+/* =========================================
+   INTERNOVA - DASHBOARD ÉTUDIANT
+   ========================================= */
+
+/* COULEURS ET TYPOGRAPHIE */
+
+.root {
+    -fx-font-family: "System";
+    -fx-font-size: 14px;
+    -fx-background-color: #faf5eb;
+    -fx-accent: #653c24;
+    -fx-focus-color: #653c24;
+    -fx-faint-focus-color: transparent;
+}
+
+.dashboard {
+    -fx-background-color: #faf5eb;
+}
+
+.label {
+    -fx-text-fill: #38241e;
+}
+
+.button {
+    -fx-cursor: hand;
+}
+
+/* =========================================
+   MENU LATÉRAL
+   ========================================= */
+
+.sidebar {
+    -fx-background-color: linear-gradient(
+        to bottom,
+        #653c24,
+        #492e1c,
+        #492e1c
+    );
+    -fx-padding: 22 12 18 12;
+    -fx-spacing: 8;
+}
+
+.sidebar-logo {
+    -fx-font-family: Serif;
+    -fx-font-size: 29px;
+    -fx-text-fill: #fff8ef;
+}
+
+.logo-arch {
+    -fx-fill: transparent;
+    -fx-stroke: #d4af67;
+    -fx-stroke-width: 1.8;
+}
+
+.gold-line {
+    -fx-background-color: #d4af67;
+    -fx-min-height: 1;
+    -fx-max-height: 1;
+    -fx-opacity: 0.65;
+}
+
+.nav-button {
+    -fx-background-color: transparent;
+    -fx-text-fill: #fff8ef;
+    -fx-font-size: 14px;
+    -fx-alignment: CENTER_LEFT;
+    -fx-padding: 12 14;
+    -fx-background-radius: 9;
+    -fx-graphic-text-gap: 12;
+    -fx-min-height: 44;
+    -fx-max-width: infinity;
+}
+
+.nav-button:hover {
+    -fx-background-color: rgba(255,255,255,0.12);
+}
+
+.nav-button:focused {
+    -fx-border-color: #d4af67;
+    -fx-border-radius: 9;
+}
+
+.nav-button.active {
+    -fx-background-color: rgba(255,255,255,0.16);
+    -fx-border-color: transparent transparent
+                      transparent #d4af67;
+    -fx-border-width: 0 0 0 4;
+    -fx-border-radius: 9;
+    -fx-font-weight: bold;
+}
+
+.nav-button SVGPath {
+    -fx-fill: transparent;
+    -fx-stroke: #fff8ef;
+    -fx-stroke-width: 1.6;
+    -fx-stroke-line-cap: round;
+    -fx-stroke-line-join: round;
+}
+
+/* Motifs marocains */
+
+.moroccan-pattern {
+    -fx-fill: transparent;
+    -fx-stroke: #d4af67;
+    -fx-stroke-width: 0.9;
+    -fx-opacity: 0.18;
+}
+
+/* =========================================
+   PROGRESSION DU PROFIL
+   ========================================= */
+
+.profile-section {
+    -fx-padding: 14 4;
+    -fx-spacing: 8;
+    -fx-alignment: CENTER;
+}
+
+.progress-track {
+    -fx-fill: transparent;
+    -fx-stroke: rgba(255,255,255,0.15);
+    -fx-stroke-width: 5;
+}
+
+.progress-ring {
+    -fx-fill: transparent;
+    -fx-stroke: #d4af67;
+    -fx-stroke-width: 5;
+    -fx-stroke-line-cap: round;
+}
+
+.progress-value {
+    -fx-font-family: Serif;
+    -fx-font-size: 21px;
+    -fx-font-weight: bold;
+    -fx-text-fill: white;
+}
+
+.profile-caption {
+    -fx-text-fill: #fff8ef;
+    -fx-font-size: 13px;
+}
+
+.cv-link {
+    -fx-text-fill: #e7c782;
+    -fx-font-size: 13px;
+    -fx-underline: true;
+    -fx-cursor: hand;
+}
+
+.cv-link:hover {
+    -fx-text-fill: white;
+}
+
+/* =========================================
+   BARRE SUPÉRIEURE
+   ========================================= */
+
+.topbar {
+    -fx-background-color: #fffcf8;
+    -fx-padding: 12 22;
+    -fx-spacing: 16;
+    -fx-alignment: CENTER_LEFT;
+    -fx-border-color: #e9dacc;
+    -fx-border-width: 0 0 1 0;
+}
+
+.search-box {
+    -fx-background-color: #faf5eb;
+    -fx-border-color: #d5bda4;
+    -fx-border-width: 1;
+    -fx-background-radius: 24;
+    -fx-border-radius: 24;
+    -fx-padding: 4 14;
+    -fx-alignment: CENTER_LEFT;
+    -fx-spacing: 8;
+}
+
+.search-box:hover {
+    -fx-border-color: #b28a52;
+}
+
+.search-field {
+    -fx-background-color: transparent;
+    -fx-text-fill: #38241e;
+    -fx-prompt-text-fill: #806b5e;
+    -fx-font-size: 13px;
+    -fx-padding: 6;
+}
+
+.search-icon {
+    -fx-fill: transparent;
+    -fx-stroke: #a77a38;
+    -fx-stroke-width: 1.7;
+}
+
+.icon-button {
+    -fx-background-color: transparent;
+    -fx-background-radius: 25;
+    -fx-padding: 8;
+}
+
+.icon-button:hover {
+    -fx-background-color: #f0e4d7;
+}
+
+.icon-button SVGPath {
+    -fx-fill: transparent;
+    -fx-stroke: #653c24;
+    -fx-stroke-width: 1.7;
+}
+
+.notification-dot {
+    -fx-fill: #8c4928;
+    -fx-stroke: white;
+    -fx-stroke-width: 1.5;
+}
+
+.avatar {
+    -fx-background-color: #653c24;
+    -fx-background-radius: 50;
+    -fx-border-radius: 50;
+    -fx-border-color: #d4af67;
+    -fx-border-width: 2;
+    -fx-min-width: 40;
+    -fx-min-height: 40;
+    -fx-max-width: 40;
+    -fx-max-height: 40;
+    -fx-alignment: CENTER;
+}
+
+.avatar-text {
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-font-size: 16px;
+}
+
+.profile-name {
+    -fx-text-fill: #653c24;
+    -fx-font-size: 15px;
+    -fx-font-weight: bold;
+}
+
+/* =========================================
+   BANNIÈRE D'ACCUEIL
+   ========================================= */
+
+.hero {
+    -fx-background-color: #653c24;
+    -fx-background-image: url("../images/riad.png");
+    -fx-background-size: cover;
+    -fx-background-position: center;
+    -fx-min-height: 175;
+}
+
+.hero-overlay {
+    -fx-background-color: linear-gradient(
+        to right,
+        rgba(53,31,16,0.97),
+        rgba(53,31,16,0.78) 40%,
+        rgba(53,31,16,0.12) 85%
+    );
+    -fx-padding: 24 30;
+    -fx-spacing: 10;
+    -fx-alignment: CENTER_LEFT;
+}
+
+.hero-title {
+    -fx-font-family: Serif;
+    -fx-font-size: 37px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #fffcf8;
+}
+
+.hero-subtitle {
+    -fx-font-size: 14px;
+    -fx-text-fill: #fff8ef;
+}
+
+.hero-line {
+    -fx-background-color: #d4af67;
+    -fx-min-height: 3;
+    -fx-max-height: 3;
+    -fx-max-width: 48;
+    -fx-background-radius: 3;
+}
+
+.hero-button {
+    -fx-background-color: #fff8ef;
+    -fx-text-fill: #653c24;
+    -fx-font-weight: bold;
+    -fx-background-radius: 9;
+    -fx-padding: 11 20;
+    -fx-font-size: 14px;
+}
+
+.hero-button:hover {
+    -fx-background-color: #ebd4ad;
+}
+
+/* =========================================
+   CONTENU PRINCIPAL
+   ========================================= */
+
+.dashboard-scroll,
+.dashboard-scroll > .viewport {
+    -fx-background-color: #faf5eb;
+}
+
+.dashboard-scroll {
+    -fx-padding: 0;
+}
+
+.content {
+    -fx-padding: 18 20 24 20;
+    -fx-spacing: 18;
+}
+
+/* =========================================
+   CARTES STATISTIQUES
+   ========================================= */
+
+.stat-card {
+    -fx-background-color: #fffcf8;
+    -fx-background-radius: 15;
+    -fx-border-color: #e7d8c8;
+    -fx-border-radius: 15;
+    -fx-padding: 15;
+    -fx-spacing: 12;
+    -fx-alignment: CENTER_LEFT;
+    -fx-effect: dropshadow(
+        gaussian,
+        rgba(85,42,25,0.09),
+        12, 0, 0, 4
+    );
+}
+
+.stat-card:hover {
+    -fx-border-color: #d4af67;
+    -fx-effect: dropshadow(
+        gaussian,
+        rgba(53,31,16,0.16),
+        16, 0, 0, 5
+    );
+}
+
+.stat-icon {
+    -fx-background-color: #f4e7d8;
+    -fx-background-radius: 11;
+    -fx-padding: 10;
+    -fx-alignment: CENTER;
+}
+
+.stat-icon SVGPath {
+    -fx-fill: transparent;
+    -fx-stroke: #653c24;
+    -fx-stroke-width: 1.8;
+    -fx-stroke-line-join: round;
+}
+
+.stat-number {
+    -fx-font-family: Serif;
+    -fx-font-size: 29px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #653c24;
+}
+
+.stat-label {
+    -fx-font-size: 13px;
+    -fx-text-fill: #50382d;
+}
+
+/* Couleurs des graphiques */
+
+.chart-bordeaux {
+    -fx-stroke: #8c4928;
+    -fx-fill: transparent;
+    -fx-stroke-width: 2;
+}
+
+.chart-gold {
+    -fx-fill: #c6984a;
+}
+
+.chart-olive {
+    -fx-stroke: #778348;
+    -fx-fill: transparent;
+    -fx-stroke-width: 2;
+}
+
+.chart-terra {
+    -fx-stroke: #b56747;
+    -fx-fill: transparent;
+    -fx-stroke-width: 2;
+}
+
+/* =========================================
+   PANNEAUX ET TITRES
+   ========================================= */
+
+.panel-card {
+    -fx-background-color: #fffcf8;
+    -fx-background-radius: 16;
+    -fx-border-radius: 16;
+    -fx-border-color: #e7d8c8;
+    -fx-padding: 18;
+    -fx-spacing: 14;
+    -fx-effect: dropshadow(
+        gaussian,
+        rgba(85,42,25,0.08),
+        12, 0, 0, 4
+    );
+}
+
+.section-title {
+    -fx-font-family: Serif;
+    -fx-font-size: 24px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #653c24;
+}
+
+.view-all {
+    -fx-background-color: transparent;
+    -fx-text-fill: #653c24;
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+    -fx-padding: 4;
+}
+
+.view-all:hover {
+    -fx-underline: true;
+}
+
+/* =========================================
+   OFFRES DE STAGE
+   ========================================= */
+
+.offer-row {
+    -fx-padding: 15 4;
+    -fx-spacing: 12;
+    -fx-alignment: CENTER_LEFT;
+    -fx-border-color: #eaddd0;
+    -fx-border-width: 1 0 0 0;
+}
+
+.offer-row:hover {
+    -fx-background-color: #faf1e7;
+    -fx-background-radius: 9;
+}
+
+.company-logo {
+    -fx-background-radius: 12;
+    -fx-min-width: 54;
+    -fx-max-width: 54;
+    -fx-min-height: 54;
+    -fx-max-height: 54;
+    -fx-alignment: CENTER;
+}
+
+.company-initials {
+    -fx-font-family: Serif;
+    -fx-font-size: 22px;
+    -fx-text-fill: white;
+}
+
+.offer-title {
+    -fx-font-family: Serif;
+    -fx-font-size: 17px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #38241e;
+}
+
+.company-name {
+    -fx-font-size: 14px;
+    -fx-text-fill: #50382d;
+}
+
+.offer-info {
+    -fx-font-size: 12px;
+    -fx-text-fill: #735c50;
+}
+
+/* Badge nouvelle offre */
+
+.badge-new {
+    -fx-background-color: #f3d69e;
+    -fx-text-fill: #684414;
+    -fx-background-radius: 7;
+    -fx-padding: 3 8;
+    -fx-font-size: 11px;
+    -fx-font-weight: bold;
+}
+
+/* Compatibilité */
+
+.badge-match {
+    -fx-background-color: #e1e9d4;
+    -fx-text-fill: #354e2b;
+    -fx-background-radius: 15;
+    -fx-padding: 5 10;
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+}
+
+.deadline {
+    -fx-text-fill: #714b39;
+    -fx-font-size: 12px;
+}
+
+/* Favoris */
+
+.favorite-button {
+    -fx-background-color: transparent;
+    -fx-background-radius: 24;
+    -fx-padding: 7;
+}
+
+.favorite-button SVGPath {
+    -fx-fill: transparent;
+    -fx-stroke: #653c24;
+    -fx-stroke-width: 1.7;
+}
+
+.favorite-button.selected SVGPath {
+    -fx-fill: #653c24;
+}
+
+.favorite-button:hover {
+    -fx-background-color: #f1e2d0;
+}
+
+/* Bouton postuler */
+
+.apply-button {
+    -fx-background-color: transparent;
+    -fx-border-color: #653c24;
+    -fx-border-radius: 8;
+    -fx-background-radius: 8;
+    -fx-text-fill: #653c24;
+    -fx-font-weight: bold;
+    -fx-padding: 8 15;
+}
+
+.apply-button:hover {
+    -fx-background-color: #653c24;
+    -fx-text-fill: white;
+}
+
+/* =========================================
+   CALENDRIER
+   ========================================= */
+
+.calendar-title {
+    -fx-font-family: Serif;
+    -fx-font-size: 22px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #653c24;
+}
+
+.calendar-arrow {
+    -fx-background-color: transparent;
+    -fx-text-fill: #653c24;
+    -fx-font-size: 18px;
+    -fx-padding: 4 8;
+    -fx-background-radius: 8;
+}
+
+.calendar-arrow:hover {
+    -fx-background-color: #f2e3d4;
+}
+
+.calendar-weekday {
+    -fx-text-fill: #74584a;
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+    -fx-alignment: CENTER;
+}
+
+.calendar-day {
+    -fx-background-color: transparent;
+    -fx-text-fill: #38241e;
+    -fx-font-size: 13px;
+    -fx-background-radius: 20;
+    -fx-alignment: CENTER;
+    -fx-min-width: 30;
+    -fx-min-height: 30;
+    -fx-padding: 3;
+}
+
+.calendar-day:hover {
+    -fx-background-color: #f0dfcc;
+}
+
+.calendar-day.today {
+    -fx-border-color: #d4af67;
+    -fx-border-radius: 20;
+}
+
+.calendar-day.selected {
+    -fx-background-color: #653c24;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+}
+
+.event-dot {
+    -fx-fill: #b98537;
+}
+
+/* =========================================
+   PROCHAIN ENTRETIEN
+   ========================================= */
+
+.interview-card {
+    -fx-background-color: #f4e5d4;
+    -fx-background-radius: 12;
+    -fx-padding: 15;
+    -fx-spacing: 8;
+}
+
+.interview-caption {
+    -fx-text-fill: #653c24;
+    -fx-font-weight: bold;
+    -fx-font-size: 13px;
+}
+
+.interview-company {
+    -fx-font-family: Serif;
+    -fx-font-weight: bold;
+    -fx-font-size: 19px;
+    -fx-text-fill: #38241e;
+}
+
+.interview-details {
+    -fx-text-fill: #50382d;
+    -fx-font-size: 13px;
+}
+
+/* =========================================
+   MESSAGES ET ÉTATS VIDES
+   ========================================= */
+
+.empty-state {
+    -fx-text-fill: #806b5e;
+    -fx-font-size: 14px;
+    -fx-padding: 24;
+    -fx-alignment: CENTER;
+    -fx-text-alignment: CENTER;
+}
+
+.success-message {
+    -fx-background-color: #e0eadc;
+    -fx-text-fill: #505e33;
+    -fx-background-radius: 9;
+    -fx-padding: 12;
+}
+
+.error-message {
+    -fx-background-color: #f5e3e3;
+    -fx-text-fill: #653c24;
+    -fx-background-radius: 9;
+    -fx-padding: 12;
+}
+
+.progress-indicator {
+    -fx-progress-color: #653c24;
+}
+
+.button:pressed {
+    -fx-opacity: 0.80;
+}
+
+.button:disabled {
+    -fx-opacity: 0.55;
+}
+.riad {-fx-background-image:url("../images/riad.png");-fx-background-size:cover;-fx-background-position:center center;}
+
+.ivory {-fx-background-color:#fffbf4;-fx-padding:4 18;-fx-border-color:transparent transparent #e5d6c5 transparent;}
+.signature {-fx-font-family:Serif;-fx-font-size:26px;-fx-font-style:italic;-fx-text-fill:#52311e;-fx-padding:0 14 0 0;}
+.ivory .nav-button {-fx-font-size:13px;-fx-text-fill:#493422;-fx-padding:9 10;-fx-border-width:0 0 2 0;-fx-border-radius:0;-fx-border-color:transparent;}
+.ivory .nav-button.active,.ivory .nav-button:hover,.ivory .nav-button:focused {-fx-border-color:transparent transparent #995b37 transparent;-fx-text-fill:#81421e;}
+.progress-value,.profile-caption,.cv-link,.cv-link:hover {-fx-text-fill:#654025;-fx-font-size:12px;}
+.progress-track {-fx-stroke:#e5dac5;-fx-stroke-width:3;}
+.progress-ring {-fx-stroke:#797849;-fx-stroke-width:3;}
+.hero-title {-fx-font-style:italic;-fx-font-weight:normal;}
+.panel-card,.stat-card {-fx-effect:null;-fx-border-radius:9;-fx-background-radius:9;}

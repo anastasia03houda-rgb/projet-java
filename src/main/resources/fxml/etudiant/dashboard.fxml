@@ -1,0 +1,630 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.shape.*?>
+<?import javafx.geometry.Insets?>
+
+<BorderPane xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="ma.emsi.internova.controller.DashboardEtudiantController"
+            fx:id="root"
+            styleClass="dashboard"
+            stylesheets="@../../css/dashboard.css">
+
+    <!-- =====================================
+         MENU LATÉRAL
+         ===================================== -->
+
+    <left>
+
+        <ScrollPane fitToWidth="true"
+                    fitToHeight="true"
+                    hbarPolicy="NEVER"
+                    prefWidth="205"
+                    minWidth="190"
+                    style="-fx-background-color: #492e1c;
+                           -fx-padding: 0;">
+
+            <VBox styleClass="sidebar">
+
+                <!-- Logo Internova -->
+
+                <VBox alignment="CENTER" spacing="5">
+
+                    <SVGPath styleClass="logo-arch"
+                             content="M0 40 V26
+                             Q0 17 10 12
+                             Q19 8 23 2
+                             Q27 8 36 12
+                             Q46 17 46 26
+                             V40
+                             M5 40 V26
+                             Q5 20 13 16
+                             Q20 12 23 9
+                             Q26 12 33 16
+                             Q41 20 41 26
+                             V40"/>
+
+                    <Label text="Internova"
+                           styleClass="sidebar-logo"/>
+
+                </VBox>
+
+                <Region prefHeight="10"/>
+
+                <Region styleClass="gold-line"/>
+
+                <Region prefHeight="8"/>
+
+                <!-- Accueil -->
+
+                <Button fx:id="btnAccueil"
+                        text="Accueil"
+                        styleClass="nav-button, active">
+
+                    <graphic>
+                        <SVGPath content="M2 10 L11 2 L20 10
+                                          V21 H14 V14 H8 V21 H2 Z"/>
+                    </graphic>
+
+                </Button>
+
+                <!-- Offres -->
+
+                <Button fx:id="btnOffres"
+                        text="Offres"
+                        styleClass="nav-button">
+
+                    <graphic>
+                        <SVGPath content="M2 7 H22 V21 H2 Z
+                                          M8 7 V3 H16 V7
+                                          M2 12 Q12 17 22 12
+                                          M12 13 V16"/>
+                    </graphic>
+
+                </Button>
+
+                <!-- Candidatures -->
+
+                <Button fx:id="btnCandidatures"
+                        text="Candidatures"
+                        styleClass="nav-button">
+
+                    <graphic>
+                        <SVGPath content="M4 2 H20 V22 H4 Z
+                                          M8 7 H16
+                                          M8 12 H16
+                                          M8 17 H13"/>
+                    </graphic>
+
+                </Button>
+
+                <!-- Favoris -->
+
+                <Button fx:id="btnFavoris"
+                        text="Favoris"
+                        styleClass="nav-button">
+
+                    <graphic>
+                        <SVGPath content="M12 21
+                                          L3 12
+                                          C-2 6 6 -1 12 6
+                                          C18 -1 26 6 21 12 Z"/>
+                    </graphic>
+
+                </Button>
+
+                <!-- Entretiens -->
+
+                <Button fx:id="btnEntretiens"
+                        text="Entretiens"
+                        styleClass="nav-button">
+
+                    <graphic>
+                        <SVGPath content="M3 5 H21 V22 H3 Z
+                                          M3 10 H21
+                                          M7 2 V7
+                                          M17 2 V7
+                                          M7 15 H10
+                                          M14 15 H17"/>
+                    </graphic>
+
+                </Button>
+
+                <!-- Mon profil -->
+
+                <Button fx:id="btnProfil"
+                        text="Mon profil"
+                        styleClass="nav-button">
+
+                    <graphic>
+                        <SVGPath content="M7 7
+                                          A5 5 0 1 0 17 7
+                                          A5 5 0 1 0 7 7
+                                          M3 22
+                                          Q3 14 12 14
+                                          Q21 14 21 22 Z"/>
+                    </graphic>
+
+                </Button>
+
+                <Region VBox.vgrow="ALWAYS"
+                        minHeight="10"/>
+
+                <Region styleClass="gold-line"/>
+
+                <!-- Progression du profil -->
+
+                <VBox styleClass="profile-section">
+
+                    <StackPane prefWidth="85"
+                               prefHeight="85">
+
+                        <Circle radius="36"
+                                styleClass="progress-track"/>
+
+                        <Arc fx:id="profileArc"
+                             radiusX="36"
+                             radiusY="36"
+                             startAngle="90"
+                             length="0"
+                             type="OPEN"
+                             styleClass="progress-ring"/>
+
+                        <Label fx:id="lblProgression"
+                               text="—"
+                               styleClass="progress-value"/>
+
+                    </StackPane>
+
+                    <Label text="Profil complété"
+                           styleClass="profile-caption"/>
+
+                    <Hyperlink fx:id="btnCV"
+                               text="Ajouter mon CV →"
+                               styleClass="cv-link"/>
+
+                </VBox>
+
+                <Region styleClass="gold-line"/>
+
+                <!-- Paramètres -->
+
+                <Button fx:id="btnParametres"
+                        text="Paramètres"
+                        styleClass="nav-button">
+
+                    <graphic>
+                        <SVGPath content="M12 2 V5
+                                          M12 19 V22
+                                          M2 12 H5
+                                          M19 12 H22
+                                          M5 5 L7 7
+                                          M17 17 L19 19
+                                          M5 19 L7 17
+                                          M17 7 L19 5
+                                          M5 12
+                                          A7 7 0 1 0 19 12
+                                          A7 7 0 1 0 5 12
+                                          M9 12
+                                          A3 3 0 1 0 15 12
+                                          A3 3 0 1 0 9 12"/>
+                    </graphic>
+
+                </Button>
+
+                <!-- Déconnexion -->
+
+                <Button fx:id="btnDeconnexion"
+                        text="Déconnexion"
+                        styleClass="nav-button">
+
+                    <graphic>
+                        <SVGPath content="M10 3 H3 V21 H10
+                                          M8 12 H22
+                                          M17 7 L22 12 L17 17"/>
+                    </graphic>
+
+                </Button>
+
+            </VBox>
+
+        </ScrollPane>
+
+    </left>
+
+    <!-- =====================================
+         ESPACE PRINCIPAL
+         ===================================== -->
+
+    <center>
+
+        <BorderPane fx:id="mainArea">
+
+            <!-- BARRE SUPÉRIEURE -->
+
+            <top>
+
+                <HBox styleClass="topbar">
+
+                    <!-- Recherche -->
+
+                    <HBox styleClass="search-box"
+                          HBox.hgrow="ALWAYS"
+                          maxWidth="520">
+
+                        <SVGPath styleClass="search-icon"
+                                 content="M2 9
+                                 A7 7 0 1 0 16 9
+                                 A7 7 0 1 0 2 9
+                                 M14 14 L21 21"/>
+
+                        <TextField fx:id="searchField"
+                                   styleClass="search-field"
+                                   promptText="Rechercher un stage, une entreprise..."
+                                   HBox.hgrow="ALWAYS"
+                                   minWidth="40"/>
+
+                    </HBox>
+
+                    <Region HBox.hgrow="ALWAYS"/>
+
+                    <!-- Notifications -->
+
+                    <StackPane>
+
+                        <Button fx:id="btnNotifications"
+                                styleClass="icon-button"
+                                accessibleText="Notifications">
+
+                            <graphic>
+                                <SVGPath content="M4 17 H20
+                                                  L18 14 V9
+                                                  A6 6 0 0 0 6 9
+                                                  V14 Z
+                                                  M10 20 Q12 23 14 20"/>
+                            </graphic>
+
+                        </Button>
+
+                        <Circle fx:id="notificationDot"
+                                radius="5"
+                                visible="false"
+                                mouseTransparent="true"
+                                StackPane.alignment="TOP_RIGHT"
+                                styleClass="notification-dot"/>
+
+                    </StackPane>
+
+                    <Separator orientation="VERTICAL"
+                               prefHeight="32"/>
+
+                    <!-- Photo ou initiales -->
+
+                    <StackPane fx:id="avatarContainer"
+                               styleClass="avatar">
+
+                        <Label fx:id="lblInitiales"
+                               text="?"
+                               styleClass="avatar-text"/>
+
+                    </StackPane>
+
+                    <Label fx:id="lblNomProfil"
+                           text="Étudiant"
+                           styleClass="profile-name"/>
+
+                    <Button fx:id="btnMenuProfil"
+                            text="⌄"
+                            styleClass="icon-button"
+                            accessibleText="Menu du profil"/>
+
+                </HBox>
+
+            </top>
+
+            <!-- CONTENU DÉFILABLE -->
+
+            <center>
+
+                <ScrollPane fx:id="dashboardScroll"
+                            styleClass="dashboard-scroll"
+                            fitToWidth="true"
+                            hbarPolicy="AS_NEEDED">
+
+                    <VBox fx:id="dashboardContent"
+                          minWidth="760">
+
+                        <!-- BANNIÈRE -->
+
+                        <StackPane styleClass="hero">
+
+                            <VBox styleClass="hero-overlay">
+
+                                <Label fx:id="lblBienvenue"
+                                       text="Bonjour !"
+                                       styleClass="hero-title"/>
+
+                                <Region styleClass="hero-line"/>
+
+                                <Label fx:id="lblSousTitre"
+                                       text="Découvrez les opportunités qui vous correspondent."
+                                       styleClass="hero-subtitle"
+                                       wrapText="true"/>
+
+                                <Button fx:id="btnExplorer"
+                                        text="Explorer les offres  →"
+                                        styleClass="hero-button"/>
+
+                            </VBox>
+
+                        </StackPane>
+
+                        <VBox styleClass="content">
+
+                            <!-- CARTES STATISTIQUES -->
+
+                            <GridPane hgap="12">
+
+                                <columnConstraints>
+
+                                    <ColumnConstraints percentWidth="25"/>
+                                    <ColumnConstraints percentWidth="25"/>
+                                    <ColumnConstraints percentWidth="25"/>
+                                    <ColumnConstraints percentWidth="25"/>
+
+                                </columnConstraints>
+
+                                <!-- Nombre d'offres -->
+
+                                <HBox styleClass="stat-card"
+                                      GridPane.columnIndex="0">
+
+                                    <StackPane styleClass="stat-icon">
+
+                                        <SVGPath content="M2 7 H22 V21 H2 Z
+                                                          M8 7 V3 H16 V7
+                                                          M2 12 Q12 17 22 12"/>
+
+                                    </StackPane>
+
+                                    <VBox alignment="CENTER_LEFT">
+
+                                        <Label fx:id="lblNbOffres"
+                                               text="—"
+                                               styleClass="stat-number"/>
+
+                                        <Label text="Offres"
+                                               styleClass="stat-label"/>
+
+                                    </VBox>
+
+                                    <Region HBox.hgrow="ALWAYS"/>
+
+                                    <StackPane fx:id="graphOffres"
+                                               prefWidth="45"
+                                               prefHeight="35"/>
+
+                                </HBox>
+
+                                <!-- Nombre de candidatures -->
+
+                                <HBox styleClass="stat-card"
+                                      GridPane.columnIndex="1">
+
+                                    <StackPane styleClass="stat-icon">
+
+                                        <SVGPath content="M4 2 H20 V22 H4 Z
+                                                          M8 7 H16
+                                                          M8 12 H16
+                                                          M8 17 H13"/>
+
+                                    </StackPane>
+
+                                    <VBox alignment="CENTER_LEFT">
+
+                                        <Label fx:id="lblNbCandidatures"
+                                               text="—"
+                                               styleClass="stat-number"/>
+
+                                        <Label text="Candidatures"
+                                               styleClass="stat-label"/>
+
+                                    </VBox>
+
+                                    <Region HBox.hgrow="ALWAYS"/>
+
+                                    <StackPane fx:id="graphCandidatures"
+                                               prefWidth="35"
+                                               prefHeight="35"/>
+
+                                </HBox>
+
+                                <!-- Nombre de favoris -->
+
+                                <HBox styleClass="stat-card"
+                                      GridPane.columnIndex="2">
+
+                                    <StackPane styleClass="stat-icon">
+
+                                        <SVGPath content="M12 21 L3 12
+                                                          C-2 6 6 -1 12 6
+                                                          C18 -1 26 6 21 12 Z"/>
+
+                                    </StackPane>
+
+                                    <VBox alignment="CENTER_LEFT">
+
+                                        <Label fx:id="lblNbFavoris"
+                                               text="—"
+                                               styleClass="stat-number"/>
+
+                                        <Label text="Favoris"
+                                               styleClass="stat-label"/>
+
+                                    </VBox>
+
+                                    <Region HBox.hgrow="ALWAYS"/>
+
+                                    <StackPane fx:id="graphFavoris"
+                                               prefWidth="45"
+                                               prefHeight="35"/>
+
+                                </HBox>
+
+                                <!-- Nombre d'entretiens -->
+
+                                <HBox styleClass="stat-card"
+                                      GridPane.columnIndex="3">
+
+                                    <StackPane styleClass="stat-icon">
+
+                                        <SVGPath content="M3 5 H21 V22 H3 Z
+                                                          M3 10 H21
+                                                          M7 2 V7
+                                                          M17 2 V7"/>
+
+                                    </StackPane>
+
+                                    <VBox alignment="CENTER_LEFT">
+
+                                        <Label fx:id="lblNbEntretiens"
+                                               text="—"
+                                               styleClass="stat-number"/>
+
+                                        <Label text="Entretiens"
+                                               styleClass="stat-label"/>
+
+                                    </VBox>
+
+                                    <Region HBox.hgrow="ALWAYS"/>
+
+                                    <StackPane fx:id="graphEntretiens"
+                                               prefWidth="35"
+                                               prefHeight="35"/>
+
+                                </HBox>
+
+                            </GridPane>
+
+                            <!-- OFFRES ET CALENDRIER -->
+
+                            <HBox spacing="16"
+                                  alignment="TOP_LEFT">
+
+                                <!-- Offres recommandées -->
+
+                                <VBox styleClass="panel-card"
+                                      HBox.hgrow="ALWAYS"
+                                      minWidth="380">
+
+                                    <HBox alignment="CENTER_LEFT">
+
+                                        <Label text="Offres pour vous"
+                                               styleClass="section-title"/>
+
+                                        <Region HBox.hgrow="ALWAYS"/>
+
+                                        <Button fx:id="btnVoirToutes"
+                                                text="Tout voir  →"
+                                                styleClass="view-all"/>
+
+                                    </HBox>
+
+                                    <VBox fx:id="offresContainer"
+                                          spacing="4">
+
+                                        <Label text="Chargement des offres..."
+                                               styleClass="empty-state"
+                                               wrapText="true"/>
+
+                                    </VBox>
+
+                                </VBox>
+
+                                <!-- Calendrier -->
+
+                                <VBox styleClass="panel-card"
+                                      prefWidth="320"
+                                      minWidth="300"
+                                      maxWidth="365">
+
+                                    <HBox alignment="CENTER_LEFT"
+                                          spacing="5">
+
+                                        <Label fx:id="lblMois"
+                                               text="Calendrier"
+                                               styleClass="calendar-title"/>
+
+                                        <Region HBox.hgrow="ALWAYS"/>
+
+                                        <Button fx:id="btnMoisPrecedent"
+                                                text="‹"
+                                                accessibleText="Mois précédent"
+                                                styleClass="calendar-arrow"/>
+
+                                        <Button fx:id="btnMoisSuivant"
+                                                text="›"
+                                                accessibleText="Mois suivant"
+                                                styleClass="calendar-arrow"/>
+
+                                    </HBox>
+
+                                    <!-- Jours générés en Java -->
+
+                                    <GridPane fx:id="calendarGrid"
+                                              hgap="3"
+                                              vgap="5"
+                                              alignment="CENTER">
+
+                                        <columnConstraints>
+
+                                            <ColumnConstraints percentWidth="14.2857"/>
+                                            <ColumnConstraints percentWidth="14.2857"/>
+                                            <ColumnConstraints percentWidth="14.2857"/>
+                                            <ColumnConstraints percentWidth="14.2857"/>
+                                            <ColumnConstraints percentWidth="14.2857"/>
+                                            <ColumnConstraints percentWidth="14.2857"/>
+                                            <ColumnConstraints percentWidth="14.2857"/>
+
+                                        </columnConstraints>
+
+                                    </GridPane>
+
+                                    <!-- Prochain entretien -->
+
+                                    <VBox fx:id="interviewCard"
+                                          styleClass="interview-card">
+
+                                        <Label text="Prochain entretien"
+                                               styleClass="interview-caption"/>
+
+                                        <Label fx:id="lblEntrepriseEntretien"
+                                               text="Aucun entretien prévu"
+                                               wrapText="true"
+                                               styleClass="interview-company"/>
+
+                                        <Label fx:id="lblDetailsEntretien"
+                                               text=""
+                                               wrapText="true"
+                                               styleClass="interview-details"/>
+
+                                    </VBox>
+
+                                </VBox>
+
+                            </HBox>
+
+                        </VBox>
+
+                    </VBox>
+
+                </ScrollPane>
+
+            </center>
+
+        </BorderPane>
+
+    </center>
+
+</BorderPane>

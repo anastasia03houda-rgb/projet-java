@@ -1,0 +1,17 @@
+/Users/houdaabdessamad/Downloads/Internova-Connexion/src/main/java/ma/emsi/internova/Main.java
+/Users/houdaabdessamad/Downloads/Internova-Connexion/src/main/java/ma/emsi/internova/config/DatabaseConnection.java
+/Users/houdaabdessamad/Downloads/Internova-Connexion/src/main/java/ma/emsi/internova/controller/Atelier.java
+/Users/houdaabdessamad/Downloads/Internova-Connexion/src/main/java/ma/emsi/internova/controller/AtelierEtudiant.java
+/Users/houdaabdessamad/Downloads/Internova-Connexion/src/main/java/ma/emsi/internova/controller/DashboardEtudiantController.java
+/Users/houdaabdessamad/Downloads/Internova-Connexion/src/main/java/ma/emsi/internova/controller/EntrepriseController.java
+/Users/houdaabdessamad/Downloads/Internova-Connexion/src/main/java/ma/emsi/internova/controller/LoginController.java
+/Users/houdaabdessamad/Downloads/Internova-Connexion/src/main/java/ma/emsi/internova/controller/PiecesEntreprise.java
+/Users/houdaabdessamad/Downloads/Internova-Connexion/src/main/java/ma/emsi/internova/controller/RegisterController.java
+/Users/houdaabdessamad/Downloads/Internova-Connexion/src/main/java/ma/emsi/internova/controller/ResponsableController.java
+/Users/houdaabdessamad/Downloads/Internova-Connexion/src/main/java/ma/emsi/internova/dao/UtilisateurDAO.java
+/Users/houdaabdessamad/Downloads/Internova-Connexion/src/main/java/ma/emsi/internova/model/Utilisateur.java
+/Users/houdaabdessamad/Downloads/Internova-Connexion/src/main/java/ma/emsi/internova/service/AuthService.java
+/Users/houdaabdessamad/Downloads/Internova-Connexion/src/main/java/ma/emsi/internova/service/InscriptionService.java
+/Users/houdaabdessamad/Downloads/Internova-Connexion/src/main/java/ma/emsi/internova/util/PasswordUtil.java
+/Users/houdaabdessamad/Downloads/Internova-Connexion/src/main/java/ma/emsi/internova/validation/EmailValidator.java
+/Users/houdaabdessamad/Downloads/Internova-Connexion/src/main/java/ma/emsi/internova/validation/PasswordValidator.java
